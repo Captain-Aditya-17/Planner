@@ -29,6 +29,7 @@ export const usePlannerStore =  create((set)=> ({
             }
             finally{
                 set({ loading: false });
+                
             }
     }
 }))

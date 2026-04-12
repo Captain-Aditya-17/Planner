@@ -4,6 +4,7 @@ import Login from "./pages/Login.jsx";
 import Home from "./pages/Home.jsx";
 import Wrapper from "./features/lib/Wrapper.jsx";
 import StudyPlan from "./pages/StudyPlan.jsx";
+import Welcome from "./pages/Welcome.jsx";
 
 export const router = createBrowserRouter([
     {
@@ -16,6 +17,10 @@ export const router = createBrowserRouter([
     },
     {
         path: '/',
+        element: <Wrapper><Welcome /></Wrapper>
+    },
+    {
+        path: '/create',
         element: <Wrapper><Home /></Wrapper>
     },
     {

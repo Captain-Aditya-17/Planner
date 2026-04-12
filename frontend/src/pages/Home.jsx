@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { usePlannerStore } from "../features/store/PlannerStore";
 import { useNavigate } from "react-router";
+import { IoIosArrowBack } from "react-icons/io";
 
 const Home = () => {
 
@@ -66,8 +67,17 @@ const Home = () => {
     navigate('/plan')
   }
 
+  const navigateToHome = ()=> {
+    navigate('/')
+  }
+
   return (
     <div className="relative min-h-screen overflow-hidden font-sans">
+      <div  className="absolute z-10 top-4 left-4 py-3 px-4 cursor-pointer bg-white/30 rounded-full backdrop-blur-sm border border-white/20">
+        <button onClick={navigateToHome}>
+          <IoIosArrowBack className="text-white text-2xl" />
+        </button>
+      </div>
 
       <div className="absolute inset-0">
         <img
